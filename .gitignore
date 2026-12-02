@@ -1,0 +1,5 @@
+test.py
+.env
+chromedriver-win64/
+wifi_autologin.log
+__pycache__/
